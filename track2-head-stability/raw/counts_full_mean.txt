@@ -1,0 +1,14 @@
+20261226T162444507488Z_full_gpt2.jsonl
+  model gpt2 | ablation mean | kind full
+  plan 54c5a4c225d1d2f0a5c23b3b33cfbdbe54a1a4f614f9624c7962303ab61ae2b3 | machine {'cpu': 'AMD EPYC 9V45 96-Core Processor', 'GITHUB_RUN_ID': '51974869451', 'GITHUB_RUN_ATTEMPT': '1', 'RUNNER_NAME': 'GitHub Actions 1000033151'}
+  finished units {'clean': 32, 'scores': 64, 'knockout': 32, 'random': 32} 160 | units with a wrong record count 0 | unfinished 0 | repeated 0
+  records {'clean': 32, 'scores': 64, 'score_matrix': 64, 'knockout': 3264, 'random': 640, 'other: memory': 1}
+  values per record {'clean: 100 ld': 32, 'scores: 144 mean_scores': 64, 'knockout: 100 drops': 3264, 'random: 100 drops': 640}
+  knockout records per evaluation cell and k {34: 96} | random sets per cell {20: 32}
+20261226T162456369172Z_full_pythia-160m.jsonl
+  model pythia-160m | ablation mean | kind full
+  plan 54c5a4c225d1d2f0a5c23b3b33cfbdbe54a1a4f614f9624c7962303ab61ae2b3 | machine {'cpu': 'Intel(R) Xeon(R) 6975P-C', 'GITHUB_RUN_ID': '51974869451', 'GITHUB_RUN_ATTEMPT': '1', 'RUNNER_NAME': 'GitHub Actions 1000033150'}
+  finished units {'clean': 32, 'scores': 64, 'knockout': 32, 'random': 32} 160 | units with a wrong record count 0 | unfinished 0 | repeated 0
+  records {'clean': 32, 'scores': 64, 'score_matrix': 64, 'knockout': 3264, 'random': 640, 'other: memory': 1}
+  values per record {'clean: 100 ld': 32, 'scores: 144 mean_scores': 64, 'knockout: 100 drops': 3264, 'random: 100 drops': 640}
+  knockout records per evaluation cell and k {34: 96} | random sets per cell {20: 32}

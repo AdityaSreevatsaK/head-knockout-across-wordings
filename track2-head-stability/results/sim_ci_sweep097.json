@@ -1,0 +1,366 @@
+{
+ "synthetic": true,
+ "mode": "sweep097",
+ "seed": 20261225,
+ "n_sims": 2000,
+ "n_boot": 1000,
+ "batch": 50,
+ "n_wordings": 8,
+ "n_orders": 2,
+ "n_tuples": 100,
+ "margin": 0.9,
+ "conf": 0.95,
+ "numpy": "2.2.6",
+ "scenarios": [
+  {
+   "scenario": "spread x0",
+   "true_te": 0.97,
+   "pair_sd": 0.0,
+   "seed": 20261625,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.0,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.0,
+    "sd_target": 0.0,
+    "sd_pair": 0.0
+   },
+   "truth_check": 0.9700146270195347,
+   "truth_check_se": 0.0004943328758525093,
+   "estimate_mean": 0.9701334803578365,
+   "estimate_sd": 0.02228858616311313,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.983,
+     "missed_low": 0.006,
+     "missed_high": 0.011,
+     "below": 0.0,
+     "above": 0.759,
+     "inconclusive": 0.241,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.0028905881754411173,
+     "max_decision_mc_se": 0.00956344603163525,
+     "mean_width": 0.11284721166212086,
+     "width_mc_se": 0.0003781332789900848
+    }
+   },
+   "seconds": 1.3
+  },
+  {
+   "scenario": "spread x1",
+   "true_te": 0.97,
+   "pair_sd": 0.048989794855663564,
+   "seed": 20261626,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.0,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.02,
+    "sd_target": 0.02,
+    "sd_pair": 0.04
+   },
+   "truth_check": 0.9691449320481733,
+   "truth_check_se": 0.0005389662492431323,
+   "estimate_mean": 0.969139084557478,
+   "estimate_sd": 0.024210020496894587,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.9895,
+     "missed_low": 0.0055,
+     "missed_high": 0.005,
+     "below": 0.0,
+     "above": 0.6265,
+     "inconclusive": 0.3735,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.0022792268425937726,
+     "max_decision_mc_se": 0.010816601823123564,
+     "mean_width": 0.12591883233560028,
+     "width_mc_se": 0.0004244035608170564
+    }
+   },
+   "seconds": 1.1
+  },
+  {
+   "scenario": "spread x2",
+   "true_te": 0.97,
+   "pair_sd": 0.09797958971132713,
+   "seed": 20261627,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.0,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.04,
+    "sd_target": 0.04,
+    "sd_pair": 0.08
+   },
+   "truth_check": 0.9694112949111223,
+   "truth_check_se": 0.0007234488652004916,
+   "estimate_mean": 0.9691616838490142,
+   "estimate_sd": 0.03225515532377866,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.98,
+     "missed_low": 0.0075,
+     "missed_high": 0.0125,
+     "below": 0.0,
+     "above": 0.414,
+     "inconclusive": 0.586,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.003130495168499707,
+     "max_decision_mc_se": 0.01101371871803525,
+     "mean_width": 0.15968452274196585,
+     "width_mc_se": 0.0006446493039328454
+    }
+   },
+   "seconds": 1.4
+  },
+  {
+   "scenario": "spread x3",
+   "true_te": 0.97,
+   "pair_sd": 0.14696938456699069,
+   "seed": 20261628,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.0,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.06,
+    "sd_target": 0.06,
+    "sd_pair": 0.12
+   },
+   "truth_check": 0.971461364074559,
+   "truth_check_se": 0.0008828492013712446,
+   "estimate_mean": 0.9709925526570298,
+   "estimate_sd": 0.03953113590375677,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.9785,
+     "missed_low": 0.0075,
+     "missed_high": 0.014,
+     "below": 0.0,
+     "above": 0.2695,
+     "inconclusive": 0.7305,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.003243281517229114,
+     "max_decision_mc_se": 0.009921435128044732,
+     "mean_width": 0.20351572215512592,
+     "width_mc_se": 0.000962107892283388
+    }
+   },
+   "seconds": 1.2
+  },
+  {
+   "scenario": "spread x4",
+   "true_te": 0.97,
+   "pair_sd": 0.19595917942265426,
+   "seed": 20261629,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.0,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.08,
+    "sd_target": 0.08,
+    "sd_pair": 0.16
+   },
+   "truth_check": 0.9692151471730117,
+   "truth_check_se": 0.0010872664441887762,
+   "estimate_mean": 0.9687250890801263,
+   "estimate_sd": 0.04849080202848787,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.976,
+     "missed_low": 0.01,
+     "missed_high": 0.014,
+     "below": 0.0,
+     "above": 0.187,
+     "inconclusive": 0.813,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.0034222799417931915,
+     "max_decision_mc_se": 0.00871868682772813,
+     "mean_width": 0.251471180330561,
+     "width_mc_se": 0.0013383811648283958
+    }
+   },
+   "seconds": 1.7
+  },
+  {
+   "scenario": "spread x6",
+   "true_te": 0.97,
+   "pair_sd": 0.29393876913398137,
+   "seed": 20261630,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.0,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.12,
+    "sd_target": 0.12,
+    "sd_pair": 0.24
+   },
+   "truth_check": 0.9693736769534649,
+   "truth_check_se": 0.001552086223789363,
+   "estimate_mean": 0.968419111728523,
+   "estimate_sd": 0.06935950128724783,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.9715,
+     "missed_low": 0.0105,
+     "missed_high": 0.018,
+     "below": 0.0,
+     "above": 0.1175,
+     "inconclusive": 0.8825,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.003720735814324901,
+     "max_decision_mc_se": 0.0072004774147274445,
+     "mean_width": 0.35929844762585067,
+     "width_mc_se": 0.002060959303681981
+    }
+   },
+   "seconds": 2.2
+  },
+  {
+   "scenario": "spread x8",
+   "true_te": 0.97,
+   "pair_sd": 0.3919183588453085,
+   "seed": 20261631,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.0,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.16,
+    "sd_target": 0.16,
+    "sd_pair": 0.32
+   },
+   "truth_check": 0.9699062108522131,
+   "truth_check_se": 0.00202309937855173,
+   "estimate_mean": 0.9684490225465359,
+   "estimate_sd": 0.09004720515658293,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.97,
+     "missed_low": 0.0105,
+     "missed_high": 0.0195,
+     "below": 0.001,
+     "above": 0.083,
+     "inconclusive": 0.916,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.003814446224552132,
+     "max_decision_mc_se": 0.006202580108309766,
+     "mean_width": 0.46885968602805805,
+     "width_mc_se": 0.002855097403585697
+    }
+   },
+   "seconds": 1.8
+  }
+ ]
+}

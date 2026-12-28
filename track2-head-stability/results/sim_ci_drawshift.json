@@ -1,0 +1,266 @@
+{
+ "synthetic": true,
+ "mode": "drawshift",
+ "seed": 20261225,
+ "n_sims": 2000,
+ "n_boot": 1000,
+ "batch": 50,
+ "n_wordings": 8,
+ "n_orders": 2,
+ "n_tuples": 100,
+ "margin": 0.9,
+ "conf": 0.95,
+ "numpy": "2.2.6",
+ "scenarios": [
+  {
+   "scenario": "draw shift SD 0.01",
+   "true_te": 0.9,
+   "pair_sd": 0.048989794855663564,
+   "seed": 20261725,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.01,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.02,
+    "sd_target": 0.02,
+    "sd_pair": 0.04
+   },
+   "truth_check": 0.898926071047339,
+   "truth_check_se": 0.0005798694813121377,
+   "estimate_mean": 0.8987381616747175,
+   "estimate_sd": 0.026012836665065684,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.975,
+     "missed_low": 0.0115,
+     "missed_high": 0.0135,
+     "below": 0.0115,
+     "above": 0.0135,
+     "inconclusive": 0.975,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.003491060010942237,
+     "max_decision_mc_se": 0.003491060010942237,
+     "mean_width": 0.12469885236511662,
+     "width_mc_se": 0.0004270933615669986
+    }
+   },
+   "seconds": 2.2
+  },
+  {
+   "scenario": "draw shift SD 0.02",
+   "true_te": 0.9,
+   "pair_sd": 0.048989794855663564,
+   "seed": 20261726,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.02,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.02,
+    "sd_target": 0.02,
+    "sd_pair": 0.04
+   },
+   "truth_check": 0.899777941538211,
+   "truth_check_se": 0.0006182674110393477,
+   "estimate_mean": 0.8997297227735346,
+   "estimate_sd": 0.027788265422790264,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.964,
+     "missed_low": 0.015,
+     "missed_high": 0.021,
+     "below": 0.015,
+     "above": 0.021,
+     "inconclusive": 0.964,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.0041655731898503495,
+     "max_decision_mc_se": 0.0041655731898503495,
+     "mean_width": 0.12465474313160048,
+     "width_mc_se": 0.00041600136610629653
+    }
+   },
+   "seconds": 2.2
+  },
+  {
+   "scenario": "draw shift SD 0.03",
+   "true_te": 0.9,
+   "pair_sd": 0.048989794855663564,
+   "seed": 20261727,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.03,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.02,
+    "sd_target": 0.02,
+    "sd_pair": 0.04
+   },
+   "truth_check": 0.8997344075470903,
+   "truth_check_se": 0.0007381571170563304,
+   "estimate_mean": 0.8996431873160626,
+   "estimate_sd": 0.033082554999532894,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.935,
+     "missed_low": 0.029,
+     "missed_high": 0.036,
+     "below": 0.029,
+     "above": 0.036,
+     "inconclusive": 0.935,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.005512485827646179,
+     "max_decision_mc_se": 0.005512485827646179,
+     "mean_width": 0.12479157729875207,
+     "width_mc_se": 0.00043377609308096804
+    }
+   },
+   "seconds": 2.0
+  },
+  {
+   "scenario": "draw shift SD 0.05",
+   "true_te": 0.9,
+   "pair_sd": 0.048989794855663564,
+   "seed": 20261728,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.05,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.02,
+    "sd_target": 0.02,
+    "sd_pair": 0.04
+   },
+   "truth_check": 0.89966893256192,
+   "truth_check_se": 0.0009561864340533789,
+   "estimate_mean": 0.8995310497315845,
+   "estimate_sd": 0.04278770045132873,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.838,
+     "missed_low": 0.08,
+     "missed_high": 0.082,
+     "below": 0.08,
+     "above": 0.082,
+     "inconclusive": 0.838,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.008238810593768981,
+     "max_decision_mc_se": 0.008238810593768981,
+     "mean_width": 0.12471550994103991,
+     "width_mc_se": 0.0004285353943841453
+    }
+   },
+   "seconds": 2.2
+  },
+  {
+   "scenario": "draw shift SD 0.08",
+   "true_te": 0.9,
+   "pair_sd": 0.048989794855663564,
+   "seed": 20261729,
+   "n_sims": 2000,
+   "params": {
+    "mu": [
+     1.1,
+     0.9
+    ],
+    "target_scale_corr": 0.5,
+    "order_specific": 0.25,
+    "sel_source": 0.05,
+    "sel_pair": 0.05,
+    "sel_common": 0.03,
+    "sel_common_transfer": 0.08,
+    "tuple_main": 0.5,
+    "tuple_transfer": 0.2,
+    "tuple_cell": 0.4,
+    "tuple_resid": 0.3,
+    "pair_shape": "normal",
+    "type_gap": 0.0,
+    "n_excluded": 0,
+    "scale_logsd": 0.15,
+    "sd_source": 0.02,
+    "sd_target": 0.02,
+    "sd_pair": 0.04
+   },
+   "truth_check": 0.9007521057737677,
+   "truth_check_se": 0.001387601136442767,
+   "estimate_mean": 0.9006867062167953,
+   "estimate_sd": 0.06183847269139143,
+   "methods": {
+    "jackknife": {
+     "coverage": 0.6705,
+     "missed_low": 0.1595,
+     "missed_high": 0.17,
+     "below": 0.1595,
+     "above": 0.17,
+     "inconclusive": 0.6705,
+     "undefined": 0.0,
+     "coverage_mc_se": 0.010510227162150207,
+     "max_decision_mc_se": 0.010510227162150207,
+     "mean_width": 0.12491430854954365,
+     "width_mc_se": 0.00043092768733392367
+    }
+   },
+   "seconds": 2.0
+  }
+ ]
+}

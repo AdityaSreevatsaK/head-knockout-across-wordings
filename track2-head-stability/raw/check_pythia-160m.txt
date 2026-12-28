@@ -1,0 +1,31 @@
+-- random token ids: 3 prompts x 18 tokens
+PASS  1 no-op, all 144 heads, logits vs full model, float64: 9.09e-13 (limit 1e-08)
+PASS  1 the same in float32: 0.00061 (limit 0.00831)
+PASS  2 per-head parts sum to attention output, relative, float64: 9.25e-16 (limit 1e-12)
+PASS  3 head_scores vs full passes, 12 heads in layers 0 1 5 6 10 11: 1.94e-12 (limit 1e-08)
+PASS  4 knockout of one head vs head_scores, same 12 heads: 2.06e-12 (limit 1e-08)
+PASS  4 head_scores, uneven batches (2 prompts x 5 heads) vs default: 3.76e-12 (limit 1e-08)
+PASS  4 knockout of 5 heads vs one full pass: 1.77e-13 (limit 1e-08)
+PASS  4 knockout of 5 heads, supplied caches and batch size 2 vs default: 4.51e-13 (limit 1e-08)
+PASS  4 mean ablation of 5 heads vs one full pass: 1.16e-12 (limit 1e-08)
+PASS  5 all heads replaced by donor, smallest change over prompts: 6.87 (must exceed 0.1)
+PASS  6 float32 head_scores, median error vs plain float32 pass (x3): 0.000106 (limit 0.000465)
+PASS  6 float32 head_scores, median error vs 1% of median |score|: 0.000216 (limit 0.000853)
+      float32 error over 144 heads: median 2.2e-04, 99th percentile 8.4e-04, max 1.5e-03; plain pass, 12 heads: max 5.8e-04
+      float32 change with batch size: max 1.6e-03. |score|: median 0.0853, max 2.37
+-- plain sentences, each the donor for the other: 2 prompts x 16 tokens
+PASS  1 no-op, all 144 heads, logits vs full model, float64: 9.09e-13 (limit 1e-08)
+PASS  1 the same in float32: 0.000732 (limit 0.00839)
+PASS  2 per-head parts sum to attention output, relative, float64: 6.7e-16 (limit 1e-12)
+PASS  3 head_scores vs full passes, 12 heads in layers 0 1 5 6 10 11: 6.86e-13 (limit 1e-08)
+PASS  4 knockout of one head vs head_scores, same 12 heads: 6.03e-13 (limit 1e-08)
+PASS  4 head_scores, uneven batches (2 prompts x 5 heads) vs default: 8.55e-13 (limit 1e-08)
+PASS  4 knockout of 5 heads vs one full pass: 4.71e-13 (limit 1e-08)
+PASS  4 knockout of 5 heads, supplied caches and batch size 2 vs default: 0 (limit 1e-08)
+PASS  4 mean ablation of 5 heads vs one full pass: 2.8e-13 (limit 1e-08)
+PASS  5 all heads replaced by donor, smallest change over prompts: 8.8 (must exceed 0.1)
+PASS  6 float32 head_scores, median error vs plain float32 pass (x3): 0.000154 (limit 0.000522)
+PASS  6 float32 head_scores, median error vs 1% of median |score|: 0.000178 (limit 0.000807)
+      float32 error over 144 heads: median 1.8e-04, 99th percentile 7.5e-04, max 1.2e-03; plain pass, 12 heads: max 5.4e-04
+      float32 change with batch size: max 5.9e-04. |score|: median 0.0807, max 3.2
+pythia-160m: all checks passed, 464.0 s

@@ -1,0 +1,126 @@
+names: {'discovery': 48, 'heldout': 48, 'pilot': 24} places: 16 objects: 16
+tuples shared by discovery/d1 and discovery/d2: 0 of 100
+tuples shared by discovery/d1 and heldout/h1: 0 of 100
+tuples shared by discovery/d1 and pilot/p1: 0 of 100
+tuples shared by discovery/d2 and heldout/h1: 0 of 100
+tuples shared by discovery/d2 and pilot/p1: 0 of 100
+tuples shared by heldout/h1 and pilot/p1: 0 of 100
+
+same in both tokenizers: token length including <|endoftext|>, and tokens from the first to the second S
+wording	length	S-to-S ABBA	S-to-S BABA
+lex1	15	6	8
+lex2	15	6	8
+lex3	15	6	8
+lex4	15	6	8
+lex5	15	6	8
+lex6	15	6	8
+lex7	15	6	8
+lex8	15	6	8
+cl1	16	7	9
+cl2	17	8	10
+cl3	16	4	6
+cl4	19	4	6
+cl5	17	5	7
+cl6	17	7	9
+cl7	17	11	13
+cl8	17	3	5
+
+examples (pilot pool)
+lex1 ABBA
+  clean: When Sarah and Alexander went to the office, Alexander gave a map to
+  donor: When Roger and Nancy went to the office, Walter gave a map to
+lex1 BABA
+  clean: When Alexander and Sarah went to the office, Alexander gave a map to
+  donor: When Roger and Nancy went to the office, Walter gave a map to
+lex2 ABBA
+  clean: After Sarah and Alexander came to the office, Alexander handed a map to
+  donor: After Roger and Nancy came to the office, Walter handed a map to
+lex2 BABA
+  clean: After Alexander and Sarah came to the office, Alexander handed a map to
+  donor: After Roger and Nancy came to the office, Walter handed a map to
+lex3 ABBA
+  clean: Once Sarah and Alexander got to the office, Alexander passed a map to
+  donor: Once Roger and Nancy got to the office, Walter passed a map to
+lex3 BABA
+  clean: Once Alexander and Sarah got to the office, Alexander passed a map to
+  donor: Once Roger and Nancy got to the office, Walter passed a map to
+lex4 ABBA
+  clean: While Sarah and Alexander were at the office, Alexander gave a map to
+  donor: While Roger and Nancy were at the office, Walter gave a map to
+lex4 BABA
+  clean: While Alexander and Sarah were at the office, Alexander gave a map to
+  donor: While Roger and Nancy were at the office, Walter gave a map to
+lex5 ABBA
+  clean: As Sarah and Alexander walked to the office, Alexander offered a map to
+  donor: As Roger and Nancy walked to the office, Walter offered a map to
+lex5 BABA
+  clean: As Alexander and Sarah walked to the office, Alexander offered a map to
+  donor: As Roger and Nancy walked to the office, Walter offered a map to
+lex6 ABBA
+  clean: Before Sarah and Alexander drove to the office, Alexander gave a map to
+  donor: Before Roger and Nancy drove to the office, Walter gave a map to
+lex6 BABA
+  clean: Before Alexander and Sarah drove to the office, Alexander gave a map to
+  donor: Before Roger and Nancy drove to the office, Walter gave a map to
+lex7 ABBA
+  clean: When Sarah and Alexander arrived at the office, Alexander presented a map to
+  donor: When Roger and Nancy arrived at the office, Walter presented a map to
+lex7 BABA
+  clean: When Alexander and Sarah arrived at the office, Alexander presented a map to
+  donor: When Roger and Nancy arrived at the office, Walter presented a map to
+lex8 ABBA
+  clean: After Sarah and Alexander returned to the office, Alexander brought a map to
+  donor: After Roger and Nancy returned to the office, Walter brought a map to
+lex8 BABA
+  clean: After Alexander and Sarah returned to the office, Alexander brought a map to
+  donor: After Roger and Nancy returned to the office, Walter brought a map to
+cl1 ABBA
+  clean: Then Sarah and Alexander went to the office, and Alexander gave a map to
+  donor: Then Roger and Nancy went to the office, and Walter gave a map to
+cl1 BABA
+  clean: Then Alexander and Sarah went to the office, and Alexander gave a map to
+  donor: Then Roger and Nancy went to the office, and Walter gave a map to
+cl2 ABBA
+  clean: Then Sarah and Alexander went to the office. There, Alexander gave a map to
+  donor: Then Roger and Nancy went to the office. There, Walter gave a map to
+cl2 BABA
+  clean: Then Alexander and Sarah went to the office. There, Alexander gave a map to
+  donor: Then Roger and Nancy went to the office. There, Walter gave a map to
+cl3 ABBA
+  clean: The office was where Sarah and Alexander went, and Alexander gave a map to
+  donor: The office was where Roger and Nancy went, and Walter gave a map to
+cl3 BABA
+  clean: The office was where Alexander and Sarah went, and Alexander gave a map to
+  donor: The office was where Roger and Nancy went, and Walter gave a map to
+cl4 ABBA
+  clean: There was a map at the office where Sarah and Alexander went, and Alexander gave it to
+  donor: There was a map at the office where Roger and Nancy went, and Walter gave it to
+cl4 BABA
+  clean: There was a map at the office where Alexander and Sarah went, and Alexander gave it to
+  donor: There was a map at the office where Roger and Nancy went, and Walter gave it to
+cl5 ABBA
+  clean: At the office, Sarah and Alexander sat down, and Alexander gave a map to
+  donor: At the office, Roger and Nancy sat down, and Walter gave a map to
+cl5 BABA
+  clean: At the office, Alexander and Sarah sat down, and Alexander gave a map to
+  donor: At the office, Roger and Nancy sat down, and Walter gave a map to
+cl6 ABBA
+  clean: The friends Sarah and Alexander met at the office, where Alexander gave a map to
+  donor: The friends Roger and Nancy met at the office, where Walter gave a map to
+cl6 BABA
+  clean: The friends Alexander and Sarah met at the office, where Alexander gave a map to
+  donor: The friends Roger and Nancy met at the office, where Walter gave a map to
+cl7 ABBA
+  clean: When Sarah and Alexander went to the office, a map was given by Alexander to
+  donor: When Roger and Nancy went to the office, a map was given by Walter to
+cl7 BABA
+  clean: When Alexander and Sarah went to the office, a map was given by Alexander to
+  donor: When Roger and Nancy went to the office, a map was given by Walter to
+cl8 ABBA
+  clean: It was at the office that Sarah met Alexander, and Alexander gave a map to
+  donor: It was at the office that Roger met Nancy, and Walter gave a map to
+cl8 BABA
+  clean: It was at the office that Alexander met Sarah, and Alexander gave a map to
+  donor: It was at the office that Roger met Nancy, and Walter gave a map to
+
+all checks passed

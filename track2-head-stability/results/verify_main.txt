@@ -1,0 +1,241 @@
+quantity                                               mine         official  difference
+
+gpt2
+decision                                              above            above              OK
+TE, k=5, donor                                 0.9629361892     0.9629361892    -3.3e-16  OK
+95% interval, low                              0.9170006274     0.9170006274    -6.7e-16  OK
+95% interval, high                              1.011172814      1.011172814     2.2e-16  OK
+TE, pairs with a clause-level wording          0.9552683765     0.9552683765    -2.2e-16  OK
+own-heads damage                                3.412117235      3.412117235     8.9e-16  OK
+damage, heads of other wordings                 3.285651167      3.285651167     0.0e+00  OK
+random-set damage                              0.1163093839     0.1163093839     0.0e+00  OK
+wordings that contribute                                 16               16     0.0e+00  OK
+kept cells                                               31               31     0.0e+00  OK
+kept cells, same heads in both draws                     29               29     0.0e+00  OK
+Jaccard within a wording                       0.9784946237     0.9784946237     0.0e+00  OK
+Jaccard between wordings                       0.7971428571     0.7951375174     2.0e-03  DIFFERS
+Jaccard between, analyse.py reading            0.7951375174     0.7951375174     0.0e+00  OK
+TE, k=3, donor                                 0.9404352201     0.9404352201    -3.3e-16  OK
+TE, k=10, donor                                0.9910331933     0.9910331933     0.0e+00  OK
+TE, k=3, mean_knockout_only                    0.9402911513     0.9402911513     4.4e-16  OK
+TE, k=5, mean_knockout_only                    0.9627657804     0.9627657804     0.0e+00  OK
+TE, k=10, mean_knockout_only                    0.990659192      0.990659192     1.1e-16  OK
+wrong heads in 6528 knockout records                      0                0     0.0e+00  OK
+lex1/ABBA kept                                         True             True              OK
+lex1/ABBA accuracy                                        1                1     0.0e+00  OK
+lex1/ABBA mean logit difference                 4.351795464      4.351795464     0.0e+00  OK
+lex1/BABA kept                                         True             True              OK
+lex1/BABA accuracy                                        1                1     0.0e+00  OK
+lex1/BABA mean logit difference                 4.575951271      4.575951271     0.0e+00  OK
+lex2/ABBA kept                                         True             True              OK
+lex2/ABBA accuracy                                        1                1     0.0e+00  OK
+lex2/ABBA mean logit difference                 3.934590034      3.934590034     0.0e+00  OK
+lex2/BABA kept                                         True             True              OK
+lex2/BABA accuracy                                     0.99             0.99     0.0e+00  OK
+lex2/BABA mean logit difference                 4.211381454      4.211381454     0.0e+00  OK
+lex3/ABBA kept                                         True             True              OK
+lex3/ABBA accuracy                                     0.99             0.99     0.0e+00  OK
+lex3/ABBA mean logit difference                 3.478624306      3.478624306     0.0e+00  OK
+lex3/BABA kept                                         True             True              OK
+lex3/BABA accuracy                                     0.98             0.98     0.0e+00  OK
+lex3/BABA mean logit difference                 3.965429497      3.965429497     0.0e+00  OK
+lex4/ABBA kept                                         True             True              OK
+lex4/ABBA accuracy                                     0.99             0.99     0.0e+00  OK
+lex4/ABBA mean logit difference                 3.370867043      3.370867043     0.0e+00  OK
+lex4/BABA kept                                         True             True              OK
+lex4/BABA accuracy                                     0.99             0.99     0.0e+00  OK
+lex4/BABA mean logit difference                 3.650704956      3.650704956     0.0e+00  OK
+lex5/ABBA kept                                         True             True              OK
+lex5/ABBA accuracy                                     0.92             0.92     0.0e+00  OK
+lex5/ABBA mean logit difference                  2.71668045       2.71668045     0.0e+00  OK
+lex5/BABA kept                                         True             True              OK
+lex5/BABA accuracy                                     0.97             0.97     0.0e+00  OK
+lex5/BABA mean logit difference                 4.469285431      4.469285431     0.0e+00  OK
+lex6/ABBA kept                                         True             True              OK
+lex6/ABBA accuracy                                        1                1     0.0e+00  OK
+lex6/ABBA mean logit difference                 3.150948601      3.150948601     0.0e+00  OK
+lex6/BABA kept                                         True             True              OK
+lex6/BABA accuracy                                     0.99             0.99     0.0e+00  OK
+lex6/BABA mean logit difference                 3.979472504      3.979472504     0.0e+00  OK
+lex7/ABBA kept                                         True             True              OK
+lex7/ABBA accuracy                                     0.98             0.98     0.0e+00  OK
+lex7/ABBA mean logit difference                 3.460976334      3.460976334     0.0e+00  OK
+lex7/BABA kept                                         True             True              OK
+lex7/BABA accuracy                                     0.98             0.98     0.0e+00  OK
+lex7/BABA mean logit difference                 4.474941788      4.474941788     0.0e+00  OK
+lex8/ABBA kept                                        False            False              OK
+lex8/ABBA accuracy                                     0.78             0.78     0.0e+00  OK
+lex8/ABBA mean logit difference                 1.187327652      1.187327652     0.0e+00  OK
+lex8/BABA kept                                         True             True              OK
+lex8/BABA accuracy                                     0.88             0.88     0.0e+00  OK
+lex8/BABA mean logit difference                 1.624635696      1.624635696     0.0e+00  OK
+cl1/ABBA kept                                          True             True              OK
+cl1/ABBA accuracy                                         1                1     0.0e+00  OK
+cl1/ABBA mean logit difference                    4.5332621        4.5332621     0.0e+00  OK
+cl1/BABA kept                                          True             True              OK
+cl1/BABA accuracy                                      0.98             0.98     0.0e+00  OK
+cl1/BABA mean logit difference                  2.445606728      2.445606728     0.0e+00  OK
+cl2/ABBA kept                                          True             True              OK
+cl2/ABBA accuracy                                         1                1     0.0e+00  OK
+cl2/ABBA mean logit difference                  4.553908997      4.553908997     0.0e+00  OK
+cl2/BABA kept                                          True             True              OK
+cl2/BABA accuracy                                      0.97             0.97     0.0e+00  OK
+cl2/BABA mean logit difference                  2.458851509      2.458851509     0.0e+00  OK
+cl3/ABBA kept                                          True             True              OK
+cl3/ABBA accuracy                                         1                1     0.0e+00  OK
+cl3/ABBA mean logit difference                  3.958726578      3.958726578     0.0e+00  OK
+cl3/BABA kept                                          True             True              OK
+cl3/BABA accuracy                                      0.99             0.99     0.0e+00  OK
+cl3/BABA mean logit difference                  3.051290054      3.051290054     0.0e+00  OK
+cl4/ABBA kept                                          True             True              OK
+cl4/ABBA accuracy                                         1                1     0.0e+00  OK
+cl4/ABBA mean logit difference                   4.15463047       4.15463047     0.0e+00  OK
+cl4/BABA kept                                          True             True              OK
+cl4/BABA accuracy                                         1                1     0.0e+00  OK
+cl4/BABA mean logit difference                  3.790927811      3.790927811     0.0e+00  OK
+cl5/ABBA kept                                          True             True              OK
+cl5/ABBA accuracy                                      0.99             0.99     0.0e+00  OK
+cl5/ABBA mean logit difference                  3.905686035      3.905686035     0.0e+00  OK
+cl5/BABA kept                                          True             True              OK
+cl5/BABA accuracy                                      0.99             0.99     0.0e+00  OK
+cl5/BABA mean logit difference                  3.686702385      3.686702385     0.0e+00  OK
+cl6/ABBA kept                                          True             True              OK
+cl6/ABBA accuracy                                      0.98             0.98     0.0e+00  OK
+cl6/ABBA mean logit difference                   2.80287056       2.80287056     0.0e+00  OK
+cl6/BABA kept                                          True             True              OK
+cl6/BABA accuracy                                      0.97             0.97     0.0e+00  OK
+cl6/BABA mean logit difference                  2.732227631      2.732227631     0.0e+00  OK
+cl7/ABBA kept                                          True             True              OK
+cl7/ABBA accuracy                                         1                1     0.0e+00  OK
+cl7/ABBA mean logit difference                  2.831267242      2.831267242     0.0e+00  OK
+cl7/BABA kept                                          True             True              OK
+cl7/BABA accuracy                                      0.98             0.98     0.0e+00  OK
+cl7/BABA mean logit difference                  3.263786469      3.263786469     0.0e+00  OK
+cl8/ABBA kept                                          True             True              OK
+cl8/ABBA accuracy                                      0.99             0.99     0.0e+00  OK
+cl8/ABBA mean logit difference                  3.143094406      3.143094406     0.0e+00  OK
+cl8/BABA kept                                          True             True              OK
+cl8/BABA accuracy                                      0.99             0.99     0.0e+00  OK
+cl8/BABA mean logit difference                  2.650448227      2.650448227     0.0e+00  OK
+
+pythia-160m
+decision                                              above            above              OK
+TE, k=5, donor                                 0.9827708692     0.9827708692    -8.9e-16  OK
+95% interval, low                              0.9491869139     0.9491869139    -8.9e-16  OK
+95% interval, high                              1.017543086      1.017543086    -8.9e-16  OK
+TE, pairs with a clause-level wording          0.9825883408     0.9825883408    -7.8e-16  OK
+own-heads damage                                5.669784883      5.669784883     2.7e-15  OK
+damage, heads of other wordings                 5.572099417      5.572099417    -2.7e-15  OK
+random-set damage                               0.189352312      0.189352312     0.0e+00  OK
+wordings that contribute                                 16               16     0.0e+00  OK
+kept cells                                               31               31     0.0e+00  OK
+kept cells, same heads in both draws                     29               29     0.0e+00  OK
+Jaccard within a wording                       0.9784946237     0.9784946237     0.0e+00  OK
+Jaccard between wordings                       0.8402116402     0.8414234511    -1.2e-03  DIFFERS
+Jaccard between, analyse.py reading            0.8414234511     0.8414234511     2.2e-16  OK
+TE, k=3, donor                                   0.95476097       0.95476097     0.0e+00  OK
+TE, k=10, donor                                0.9784658566     0.9784658566    -1.1e-16  OK
+TE, k=3, mean_knockout_only                    0.9512329025     0.9512329025    -1.1e-16  OK
+TE, k=5, mean_knockout_only                    0.9807642892     0.9807642892    -2.2e-16  OK
+TE, k=10, mean_knockout_only                   0.9769063601     0.9769063601     1.1e-16  OK
+wrong heads in 6528 knockout records                      0                0     0.0e+00  OK
+lex1/ABBA kept                                         True             True              OK
+lex1/ABBA accuracy                                     0.98             0.98     0.0e+00  OK
+lex1/ABBA mean logit difference                 3.823228149      3.823228149     0.0e+00  OK
+lex1/BABA kept                                         True             True              OK
+lex1/BABA accuracy                                        1                1     0.0e+00  OK
+lex1/BABA mean logit difference                 7.310609131      7.310609131     0.0e+00  OK
+lex2/ABBA kept                                         True             True              OK
+lex2/ABBA accuracy                                        1                1     0.0e+00  OK
+lex2/ABBA mean logit difference                 4.954384155      4.954384155     0.0e+00  OK
+lex2/BABA kept                                         True             True              OK
+lex2/BABA accuracy                                        1                1     0.0e+00  OK
+lex2/BABA mean logit difference                 6.846903687      6.846903687     0.0e+00  OK
+lex3/ABBA kept                                         True             True              OK
+lex3/ABBA accuracy                                     0.94             0.94     0.0e+00  OK
+lex3/ABBA mean logit difference                 3.020510864      3.020510864     0.0e+00  OK
+lex3/BABA kept                                         True             True              OK
+lex3/BABA accuracy                                        1                1     0.0e+00  OK
+lex3/BABA mean logit difference                 6.502503662      6.502503662     0.0e+00  OK
+lex4/ABBA kept                                         True             True              OK
+lex4/ABBA accuracy                                     0.97             0.97     0.0e+00  OK
+lex4/ABBA mean logit difference                 2.986022949      2.986022949     0.0e+00  OK
+lex4/BABA kept                                         True             True              OK
+lex4/BABA accuracy                                        1                1     0.0e+00  OK
+lex4/BABA mean logit difference                 6.915059814      6.915059814     0.0e+00  OK
+lex5/ABBA kept                                         True             True              OK
+lex5/ABBA accuracy                                     0.85             0.85     0.0e+00  OK
+lex5/ABBA mean logit difference                 2.349664307      2.349664307     0.0e+00  OK
+lex5/BABA kept                                         True             True              OK
+lex5/BABA accuracy                                        1                1     0.0e+00  OK
+lex5/BABA mean logit difference                 6.919712524      6.919712524     0.0e+00  OK
+lex6/ABBA kept                                         True             True              OK
+lex6/ABBA accuracy                                      0.9              0.9     0.0e+00  OK
+lex6/ABBA mean logit difference                 2.488930054      2.488930054     0.0e+00  OK
+lex6/BABA kept                                         True             True              OK
+lex6/BABA accuracy                                        1                1     0.0e+00  OK
+lex6/BABA mean logit difference                 5.410744629      5.410744629     0.0e+00  OK
+lex7/ABBA kept                                         True             True              OK
+lex7/ABBA accuracy                                     0.97             0.97     0.0e+00  OK
+lex7/ABBA mean logit difference                 3.319824219      3.319824219     0.0e+00  OK
+lex7/BABA kept                                         True             True              OK
+lex7/BABA accuracy                                     0.99             0.99     0.0e+00  OK
+lex7/BABA mean logit difference                  6.87382019       6.87382019     0.0e+00  OK
+lex8/ABBA kept                                        False            False              OK
+lex8/ABBA accuracy                                     0.76             0.76     0.0e+00  OK
+lex8/ABBA mean logit difference                 1.560513916      1.560513916     0.0e+00  OK
+lex8/BABA kept                                         True             True              OK
+lex8/BABA accuracy                                     0.95             0.95     0.0e+00  OK
+lex8/BABA mean logit difference                 3.823591309      3.823591309     0.0e+00  OK
+cl1/ABBA kept                                          True             True              OK
+cl1/ABBA accuracy                                         1                1     0.0e+00  OK
+cl1/ABBA mean logit difference                    5.7484021        5.7484021     0.0e+00  OK
+cl1/BABA kept                                          True             True              OK
+cl1/BABA accuracy                                         1                1     0.0e+00  OK
+cl1/BABA mean logit difference                  5.928913574      5.928913574     0.0e+00  OK
+cl2/ABBA kept                                          True             True              OK
+cl2/ABBA accuracy                                         1                1     0.0e+00  OK
+cl2/ABBA mean logit difference                   4.38128479       4.38128479     0.0e+00  OK
+cl2/BABA kept                                          True             True              OK
+cl2/BABA accuracy                                         1                1     0.0e+00  OK
+cl2/BABA mean logit difference                  5.090657349      5.090657349     0.0e+00  OK
+cl3/ABBA kept                                          True             True              OK
+cl3/ABBA accuracy                                         1                1     0.0e+00  OK
+cl3/ABBA mean logit difference                  5.224507446      5.224507446     0.0e+00  OK
+cl3/BABA kept                                          True             True              OK
+cl3/BABA accuracy                                         1                1     0.0e+00  OK
+cl3/BABA mean logit difference                    6.6021521        6.6021521     0.0e+00  OK
+cl4/ABBA kept                                          True             True              OK
+cl4/ABBA accuracy                                         1                1     0.0e+00  OK
+cl4/ABBA mean logit difference                  4.435813599      4.435813599     0.0e+00  OK
+cl4/BABA kept                                          True             True              OK
+cl4/BABA accuracy                                         1                1     0.0e+00  OK
+cl4/BABA mean logit difference                  6.214436035      6.214436035     0.0e+00  OK
+cl5/ABBA kept                                          True             True              OK
+cl5/ABBA accuracy                                      0.99             0.99     0.0e+00  OK
+cl5/ABBA mean logit difference                  5.328536377      5.328536377     0.0e+00  OK
+cl5/BABA kept                                          True             True              OK
+cl5/BABA accuracy                                         1                1     0.0e+00  OK
+cl5/BABA mean logit difference                  6.602019043      6.602019043     0.0e+00  OK
+cl6/ABBA kept                                          True             True              OK
+cl6/ABBA accuracy                                      0.97             0.97     0.0e+00  OK
+cl6/ABBA mean logit difference                  4.709093628      4.709093628     0.0e+00  OK
+cl6/BABA kept                                          True             True              OK
+cl6/BABA accuracy                                         1                1     0.0e+00  OK
+cl6/BABA mean logit difference                  5.928498535      5.928498535     0.0e+00  OK
+cl7/ABBA kept                                          True             True              OK
+cl7/ABBA accuracy                                      0.85             0.85     0.0e+00  OK
+cl7/ABBA mean logit difference                  1.747802124      1.747802124     0.0e+00  OK
+cl7/BABA kept                                          True             True              OK
+cl7/BABA accuracy                                         1                1     0.0e+00  OK
+cl7/BABA mean logit difference                  6.252045898      6.252045898     0.0e+00  OK
+cl8/ABBA kept                                          True             True              OK
+cl8/ABBA accuracy                                      0.92             0.92     0.0e+00  OK
+cl8/ABBA mean logit difference                  2.291641235      2.291641235     0.0e+00  OK
+cl8/BABA kept                                          True             True              OK
+cl8/BABA accuracy                                         1                1     0.0e+00  OK
+cl8/BABA mean logit difference                  5.910643311      5.910643311     0.0e+00  OK
+
+232 compared, 2 differ
+  gpt2: Jaccard between wordings
+  pythia-160m: Jaccard between wordings
