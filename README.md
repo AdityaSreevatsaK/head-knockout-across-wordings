@@ -87,6 +87,7 @@ To repeat a simulation, run it in the copy that `reproduce.py` made, for example
 |---|---|
 | `reproduce.py`, `make_tables.py` | the one command, and the tables it writes |
 | `paper_tables.md` | the result tables of the paper |
+| `AGENTS.md` | short guide for changing this repository: what must stay as it is, and how to check a change |
 | `prepare_model_run.py` | only for new model runs (section 4) |
 | `track2-head-stability/plan.md`, `plan.frozen.json` | the plan, frozen on 26 December 2026, with its hash and time |
 | `track2-head-stability/code/` | all scripts |
