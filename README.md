@@ -20,7 +20,7 @@ A language model has many small parts called attention heads. To find the heads 
 **Main result: the hypothesis was not supported.** This is a negative result. Heads from other wordings did 3.7% and 1.7% less damage, and both intervals lie above 0.90.
 
 - **With three heads it is less clear.** In GPT-2 small, the interval reaches below 0.90 (0.878 to 1.007).
-- **One wording behaves differently.** On "It was at the store that Mary met John, and John gave a drink to", heads from other wordings did only 79% and 78% of the damage of its own heads. This was found after the results were known, so it is exploratory.
+- **One wording behaves differently.** On "It was at the store that Mary met John, and John gave a drink to", heads from other wordings did only 79% and 78% of the damage of its own heads. These are averages over the two name orders, which differ: 0.676 with IO named first and 0.964 with S named first in GPT-2 small, 0.761 and 0.803 in Pythia-160M. All of this was found after the results were known, so it is exploratory.
 
 **What it does not show:** that important heads in general do not depend on wording, that any single new sentence is safe, or that the loss is zero. See [Limits](#6-limits).
 
@@ -78,6 +78,7 @@ Not repeated by the command:
 | Appendix A.2: pilots | `raw/github-pilot/` and the section "Pilot outcome" of `plan.md` |
 | Appendix A.4: simulations | `results/sim_ci_w16_*.json` for 16 wordings, written by `code/simulate_ci.py`. The other `results/sim_ci_*.json` are for the first design with 8 wordings, and an earlier version of the script wrote them |
 | Appendix A.5: code checks | `raw/check_gpt2.txt` and `raw/check_pythia-160m.txt`, written by `code/check_ablate.py` |
+| Section 4.3: cl8 split by name order (exploratory) | computed from the cell means in `results/full_main.json`; not in `paper_tables.md` |
 
 To repeat a simulation, run it in the copy that `reproduce.py` made, for example `python rerun/track2-head-stability/code/simulate_ci.py sweep080`. It writes into the `results/` folder beside its own code, so do not run it in the original folder. This example took 75 seconds and gave the saved numbers again. Only the times in the field `seconds` differ.
 
@@ -96,6 +97,8 @@ To repeat a simulation, run it in the copy that `reproduce.py` made, for example
 | `shared/` | writes the logs and refuses a full run if the plan has changed |
 
 The folder names are those of the study, because the frozen files use them.
+
+The frozen plan names roles such as 'the lead', 'reader agents' and reviewers. These were AI assistants (Claude) working under the author's direction.
 
 **Frozen code.** `prompts.py`, `ablate.py`, `run_study.py`, `analyse.py`, `simulate_ci.py` and `report.py` were frozen with the plan, which lists their SHA-256. The scripts `verify_main.py`, `explore_main.py` and `explore_full_mean.py` were written later. Some help texts show `python -m shared.heavyjob` or the folder `ai-studies/`. Both belong to the PC of the study: leave out the first, and use this folder in place of the second.
 
@@ -122,7 +125,7 @@ Each line is one record. The first describes the run: model, versions, hashes of
 
 `ABBA` means that the right answer (IO) is named first, `BABA` that the repeated name (S) is named first. `lex1` to `lex8` are the lexical wordings, `cl1` to `cl8` the clause-level ones.
 
-**Left out:** the text of the paper, notes from reading other papers, speed tests, checks on made-up data, and the job logs of the runs. The plan names some of these files.
+**Left out:** the text of the paper, notes from reading other papers, speed tests, checks on made-up data, the review of the plan, an unfinished local pilot, and the job logs of the runs. The plan names some of these files.
 
 ## 4. New model runs (optional, hours)
 
@@ -159,7 +162,7 @@ Another processor can give slightly different numbers. In a test of `--stage cle
 | What | Licence |
 |---|---|
 | Code | MIT, see [LICENSE](LICENSE) |
-| Raw records and saved results | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Aditya Sreevatsa K |
+| Raw records, saved results, plan, tables and documentation | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Aditya Sreevatsa K |
 | Models | their own licences: MIT (GPT-2 small, `openai-community/gpt2`), Apache-2.0 (Pythia-160M, `EleutherAI/pythia-160m`). No weights are in this repository |
 
 ## 6. Limits
